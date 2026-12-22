@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Gera Senha</string>
+    <string name="splash_tagline">Offline e seguro</string>
+    <string name="tap_to_copy">Toque para copiar</string>
+    <string name="password_copied">Copiada</string>
+    <string name="password_copied_snackbar">Senha copiada</string>
+    <string name="copy_password_content_description">Copiar senha gerada</string>
+    <string name="option_letters_only">Letras</string>
+    <string name="option_numbers_only">Números</string>
+    <string name="option_alphanumeric">Letras e números</string>
+    <string name="option_special_only">Especiais</string>
+    <string name="option_complete">Completa</string>
+    <string name="length_section_label">Tamanho</string>
+    <string name="generate_password_button">Gerar senha</string>
+    <string name="clip_label_password">Senha gerada</string>
+    <string name="switch_to_dark_theme">Ativar modo escuro</string>
+    <string name="switch_to_light_theme">Ativar modo claro</string>
+    <string name="following_system_theme">Seguindo o tema do dispositivo</string>
+    <string name="copyright_notice">© Samue1Fontes</string>
+</resources>

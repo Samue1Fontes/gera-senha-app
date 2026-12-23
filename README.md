@@ -1,4 +1,6 @@
-![Logo Gera Senha](app/src/main/res/mipmap-xxxhdpi/ic_launcher.png)
+<div align="center">
+
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Logo Gera Senha" width="112" height="112" />
 
 # Gera Senha
 
@@ -15,6 +17,8 @@
 [![Docker](https://img.shields.io/badge/Docker-Build_Ready-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Testes](https://img.shields.io/badge/Testes-18_passing-25A162?style=flat-square&logo=junit5&logoColor=white)](https://junit.org/junit4/)
 [![Offline](https://img.shields.io/badge/Rede-0_permissoes-8A5BF5?style=flat-square)](#segurança-e-privacidade)
+
+</div>
 
 ---
 

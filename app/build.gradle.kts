@@ -61,6 +61,18 @@ android {
             isReturnDefaultValues = false
         }
     }
+
+    applicationVariants.all {
+        val variant = this
+        outputs.all {
+            val output = this as com.android.build.gradle.internal.api.BaseVariantOutputImpl
+            output.outputFileName = if (variant.buildType.name == "debug") {
+                "gera-senha.apk"
+            } else {
+                "gera-senha-${variant.versionName}.apk"
+            }
+        }
+    }
 }
 
 dependencies {

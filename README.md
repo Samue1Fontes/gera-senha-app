@@ -160,7 +160,7 @@ Com **JDK 17** e **Android SDK** (`platforms;android-36`, `build-tools;36.0.0`, 
 Saída do APK de debug:
 
 ```text
-app/build/outputs/apk/debug/app-debug.apk
+app/build/outputs/apk/debug/gera-senha.apk
 ```
 
 ---

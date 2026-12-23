@@ -42,11 +42,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.hypot
 
-private val BrandOrange = Color(0xFFE85D04)
-private val BrandOrangeMid = Color(0xFF943F0E)
-private val BrandObsidian = Color(0xFF1B161E)
-private val BrandVioletMid = Color(0xFF493275)
-private val BrandViolet = Color(0xFF8B5CF6)
+private val BrandOrange = Color(0xFFFE6A00)
+private val BrandMid = Color(0xFFC5637C)
+private val BrandViolet = Color(0xFF8A5BF5)
 
 /**
  * Calm, choreographed launch splash matching the final Gera Senha identity
@@ -134,15 +132,13 @@ fun SplashOverlay(
             },
         contentAlignment = Alignment.Center
     ) {
-        // Signature full-bleed Azimov Orange -> Obsidian -> Violet diagonal gradient stage
+        // Signature full-bleed orange -> violet diagonal gradient stage
         Canvas(modifier = Modifier.fillMaxSize()) {
             drawRect(
                 brush = Brush.linearGradient(
                     colorStops = arrayOf(
                         0.0f to BrandOrange,
-                        0.22f to BrandOrangeMid,
-                        0.50f to BrandObsidian,
-                        0.78f to BrandVioletMid,
+                        0.50f to BrandMid,
                         1.0f to BrandViolet
                     ),
                     start = Offset.Zero,

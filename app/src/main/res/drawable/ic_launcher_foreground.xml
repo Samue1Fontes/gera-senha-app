@@ -1,27 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Crisp flat-ended rounded-corner 6-arm white asterisk centered inside the 66dp safe zone -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z" />
-    <group
-        android:pivotX="54"
-        android:pivotY="54"
-        android:rotation="60">
+    <!-- Left half: pure white asterisk -->
+    <group>
+        <clip-path android:pathData="M0,0 H54 V108 H0 Z" />
         <path
             android:fillColor="#FFFFFF"
             android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z" />
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="60">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z" />
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="120">
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z" />
+        </group>
     </group>
-    <group
-        android:pivotX="54"
-        android:pivotY="54"
-        android:rotation="120">
-        <path
-            android:fillColor="#FFFFFF"
-            android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z" />
+
+    <!-- Right half: Orange -> Violet gradient asterisk -->
+    <group>
+        <clip-path android:pathData="M54,0 H108 V108 H54 Z" />
+        <path android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="54"
+                    android:endY="77"
+                    android:startX="54"
+                    android:startY="31"
+                    android:type="linear">
+                    <item
+                        android:color="#FE6A00"
+                        android:offset="0.0" />
+                    <item
+                        android:color="#C5637C"
+                        android:offset="0.50" />
+                    <item
+                        android:color="#8A5BF5"
+                        android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="60">
+            <path android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:endX="74"
+                        android:endY="66"
+                        android:startX="34"
+                        android:startY="42"
+                        android:type="linear">
+                        <item
+                            android:color="#FE6A00"
+                            android:offset="0.0" />
+                        <item
+                            android:color="#C5637C"
+                            android:offset="0.50" />
+                        <item
+                            android:color="#8A5BF5"
+                            android:offset="1.0" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
+        <group
+            android:pivotX="54"
+            android:pivotY="54"
+            android:rotation="120">
+            <path android:pathData="M51.3,31 H56.7 C57.6,31 58.3,31.7 58.3,32.6 V75.4 C58.3,76.3 57.6,77 56.7,77 H51.3 C50.4,77 49.7,76.3 49.7,75.4 V32.6 C49.7,31.7 50.4,31 51.3,31 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:endX="74"
+                        android:endY="42"
+                        android:startX="34"
+                        android:startY="66"
+                        android:type="linear">
+                        <item
+                            android:color="#FE6A00"
+                            android:offset="0.0" />
+                        <item
+                            android:color="#C5637C"
+                            android:offset="0.50" />
+                        <item
+                            android:color="#8A5BF5"
+                            android:offset="1.0" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+        </group>
     </group>
 </vector>

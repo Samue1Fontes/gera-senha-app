@@ -2,7 +2,7 @@
 
 <br />
 
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Logo Gera Senha" width="116" height="116" />
+<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Logo Gera Senha" width="112" height="112" />
 
 # Gera Senha
 
@@ -10,17 +10,17 @@
 
 <br />
 
-[![Versão](https://img.shields.io/badge/versão-1.0.0-141416?style=for-the-badge)](https://github.com/Samue1Fontes/gerador-senhas-android/releases)
+[![Versao](https://img.shields.io/badge/versao-1.0.0-141416?style=for-the-badge)](https://github.com/Samue1Fontes/gerador-senhas-android/releases)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/Compose-BOM%202025.12.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
-[![Material 3](https://img.shields.io/badge/Material%203-Design-FE6A00?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-BOM_2025.12.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Material 3](https://img.shields.io/badge/Material_3-Design-FE6A00?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
 
-[![Android](https://img.shields.io/badge/Android-API%2024%2B%20→%2036-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
-[![Gradle](https://img.shields.io/badge/Gradle-8.13%20Kotlin%20DSL-02303A?style=flat-square&logo=gradle&logoColor=white)](https://gradle.org/)
-[![JDK](https://img.shields.io/badge/JDK-17%20Temurin-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Docker](https://img.shields.io/badge/Docker-Build%20Ready-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![JUnit](https://img.shields.io/badge/Testes-18%20passing-25A162?style=flat-square&logo=junit5&logoColor=white)](https://junit.org/junit4/)
-[![Offline](https://img.shields.io/badge/Rede-0%20permissões-8A5BF5?style=flat-square)](#segurança-e-privacidade)
+[![Android](https://img.shields.io/badge/Android-API_24_a_36-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+[![Gradle](https://img.shields.io/badge/Gradle-8.13-02303A?style=flat-square&logo=gradle&logoColor=white)](https://gradle.org/)
+[![JDK](https://img.shields.io/badge/JDK-17_Temurin-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
+[![Docker](https://img.shields.io/badge/Docker-Build_Ready-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Testes](https://img.shields.io/badge/Testes-18_passing-25A162?style=flat-square&logo=junit5&logoColor=white)](https://junit.org/junit4/)
+[![Offline](https://img.shields.io/badge/Rede-0_permissoes-8A5BF5?style=flat-square)](#segurança-e-privacidade)
 
 <br />
 
@@ -81,10 +81,10 @@ Todas as senhas são geradas exclusivamente em memória usando **`java.security.
 
 Logo oficial dividida **50/50** unindo as duas personalidades do aplicativo: metade em gradiente vertical (`#FE6A00` → `#C5637C` → `#8A5BF5`) com asterisco branco; metade em **Obsidian `#141416`** com asterisco em gradiente. Disponível em vetor adaptativo (API 26+), camada monocromática (Android 13+) e fallbacks PNG (`mdpi`–`xxxhdpi`).
 
-| Tema | Fundo | Superfície | Destaque & CTA | Opção ativa |
+| Tema | Fundo | Superfície | Destaque e CTA | Opção ativa |
 | :--- | :---: | :---: | :---: | :---: |
-| **Claro (Azimov)** | ![#FFFFFF](https://img.shields.io/badge/-%23FFFFFF-FFFFFF?style=flat-square&labelColor=FFFFFF) | ![#F5F5F7](https://img.shields.io/badge/-%23F5F5F7-F5F5F7?style=flat-square&labelColor=F5F5F7) | ![#E85D04](https://img.shields.io/badge/-%23E85D04-E85D04?style=flat-square&labelColor=E85D04) | ![#111113](https://img.shields.io/badge/-%23111113-111113?style=flat-square&labelColor=111113) |
-| **Escuro (Obsidian)** | ![#141416](https://img.shields.io/badge/-%23141416-141416?style=flat-square&labelColor=141416) | ![#1E1E22](https://img.shields.io/badge/-%231E1E22-1E1E22?style=flat-square&labelColor=1E1E22) | ![#8B5CF6](https://img.shields.io/badge/-%238B5CF6-8B5CF6?style=flat-square&labelColor=8B5CF6) | ![#F4F4F5](https://img.shields.io/badge/-%23F4F4F5-F4F4F5?style=flat-square&labelColor=F4F4F5) |
+| **Claro (Azimov)** | `#FFFFFF` | `#F5F5F7` | `#E85D04` | `#111113` |
+| **Escuro (Obsidian)** | `#141416` | `#1E1E22` | `#8B5CF6` | `#F4F4F5` |
 
 ---
 
@@ -101,12 +101,18 @@ Logo oficial dividida **50/50** unindo as duas personalidades do aplicativo: met
 
 Padrão **MVVM + Unidirectional Data Flow (UDF)** com camada `domain` em **Kotlin puro** (sem dependências do Android SDK):
 
-```mermaid
-flowchart LR
-    UI["Compose UI<br/>(Stateless / Dumb)"] -- "eventos" --> VM["PasswordViewModel<br/>(StateFlow)"]
-    VM -- "PasswordUiState" --> UI
-    VM --> GEN["SecurePasswordGenerator<br/>(domain puro · SecureRandom)"]
-    VM --> REPO["ThemePreferenceRepository<br/>(SharedPreferences)"]
+```text
++--------------------------+   eventos    +-----------------------------+
+|       Compose UI         | -----------> |      PasswordViewModel      |
+|   (Stateless / Dumb)     | <----------- |         (StateFlow)         |
++--------------------------+   UiState    +--------------+--------------+
+                                                         |
+                              +--------------------------+--------------------------+
+                              v                                                     v
+              +-------------------------------+                    +--------------------------------+
+              |   SecurePasswordGenerator     |                    |   ThemePreferenceRepository    |
+              |  (domain puro · SecureRandom) |                    |      (SharedPreferences)       |
+              +-------------------------------+                    +--------------------------------+
 ```
 
 <details>

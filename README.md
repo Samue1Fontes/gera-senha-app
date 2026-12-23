@@ -1,18 +1,12 @@
-<div align="center">
-
-<br />
-
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Logo Gera Senha" width="112" height="112" />
+![Logo Gera Senha](app/src/main/res/mipmap-xxxhdpi/ic_launcher.png)
 
 # Gera Senha
 
 **Gerador de senhas nativo Android — minimalista, seguro e 100% offline.**
 
-<br />
-
 [![Versao](https://img.shields.io/badge/versao-1.0.0-141416?style=for-the-badge)](https://github.com/Samue1Fontes/gerador-senhas-android/releases)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-BOM_2025.12.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2025.12.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
 [![Material 3](https://img.shields.io/badge/Material_3-Design-FE6A00?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
 
 [![Android](https://img.shields.io/badge/Android-API_24_a_36-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
@@ -22,64 +16,30 @@
 [![Testes](https://img.shields.io/badge/Testes-18_passing-25A162?style=flat-square&logo=junit5&logoColor=white)](https://junit.org/junit4/)
 [![Offline](https://img.shields.io/badge/Rede-0_permissoes-8A5BF5?style=flat-square)](#segurança-e-privacidade)
 
-<br />
-
-[Funcionalidades](#funcionalidades) · [Identidade visual](#identidade-visual) · [Arquitetura](#arquitetura) · [Execução](#como-executar) · [Testes](#testes-automatizados)
-
-<br />
-
-</div>
-
 ---
 
 ## Sobre
 
 O **Gera Senha** é um aplicativo Android nativo de **tela única**, criado para entregar uma experiência rápida, elegante e confiável no uso diário — sem distrações, sem anúncios, sem login e sem tráfego de rede.
 
-Todas as senhas são geradas exclusivamente em memória usando **`java.security.SecureRandom`** com embaralhamento **Fisher-Yates**. Apenas a preferência de tema visual é salva localmente.
+Todas as senhas são geradas exclusivamente em memória usando `java.security.SecureRandom` com embaralhamento **Fisher-Yates**. Apenas a preferência de tema visual é salva localmente.
 
 ---
 
 ## Funcionalidades
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>5 modos de geração</h3>
-      Escolha entre <b>Letras</b> (A–Z / a–z), <b>Números</b> (0–9), <b>Letras e números</b>, <b>Especiais</b> ou <b>Todos os caracteres</b>.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Tamanho de 4 a 16</h3>
-      Slider horizontal discreto (inicial em <b>8</b>, até o padrão de mercado <b>16</b>) com contador animado e feedback háptico.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Cópia segura em 1 toque</h3>
-      Toque em qualquer ponto do card para copiar. No Android 13+, a prévia do sistema é ocultada com <code>EXTRA_IS_SENSITIVE</code>.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Dois temas + GPU crossfade</h3>
-      Segue o tema do sistema por padrão. Alterne entre <b>Claro (Azimov)</b> e <b>Escuro (Obsidian)</b> com transição fluida em <code>460ms</code> sem recomposições por frame.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Tipografia fixa e centralizada</h3>
-      Fonte monoespaçada sempre em <b>25.sp</b> do tamanho mínimo ao máximo — leitura clara, sem saltos nem redimensionamento.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Motion e splash coreografada</h3>
-      Abertura com asterisco girando 60°, decodificação <i>cipher</i>, íris circular, <i>cipher scramble</i> ao gerar e brilho diagonal no botão principal.
-    </td>
-  </tr>
-</table>
+- **5 modos de geração:** **Letras** (`A–Z` / `a–z`), **Números** (`0–9`), **Letras e números**, **Especiais** e **Todos os caracteres**.
+- **Tamanho de 4 a 16 caracteres:** slider horizontal discreto (inicial em `8`, até o padrão de mercado `16`) com contador animado e feedback háptico.
+- **Cópia segura em 1 toque:** toque em qualquer ponto do card para copiar. No Android 13+, a prévia do sistema é ocultada com `EXTRA_IS_SENSITIVE`.
+- **Dois temas com transição GPU:** segue o tema do dispositivo por padrão (`SYSTEM`). Alterne entre **Claro (Azimov)** e **Escuro (Obsidian)** com crossfade fluido em `460ms` sem recomposições por frame.
+- **Tipografia fixa e centralizada:** fonte monoespaçada sempre em `25.sp` do tamanho mínimo ao máximo — leitura clara, sem saltos.
+- **Motion e splash coreografada:** abertura com asterisco girando `60°`, decodificação *cipher*, íris circular, *cipher scramble* ao gerar e brilho diagonal no botão principal.
 
 ---
 
 ## Identidade visual
 
-Logo oficial dividida **50/50** unindo as duas personalidades do aplicativo: metade em gradiente vertical (`#FE6A00` → `#C5637C` → `#8A5BF5`) com asterisco branco; metade em **Obsidian `#141416`** com asterisco em gradiente. Disponível em vetor adaptativo (API 26+), camada monocromática (Android 13+) e fallbacks PNG (`mdpi`–`xxxhdpi`).
+Logo oficial dividida **50/50** unindo as duas personalidades do aplicativo: metade em gradiente vertical (`#FE6A00` → `#C5637C` → `#8A5BF5`) com asterisco branco; metade em **Obsidian `#141416`** com asterisco em gradiente.
 
 | Tema | Fundo | Superfície | Destaque e CTA | Opção ativa |
 | :--- | :---: | :---: | :---: | :---: |
@@ -115,8 +75,9 @@ Padrão **MVVM + Unidirectional Data Flow (UDF)** com camada `domain` em **Kotli
               +-------------------------------+                    +--------------------------------+
 ```
 
-<details>
-<summary><strong>Ver estrutura completa de pastas</strong></summary>
+---
+
+## Estrutura de pastas
 
 ```text
 gerador-senhas-android/
@@ -128,32 +89,17 @@ gerador-senhas-android/
 │       │   ├── AndroidManifest.xml
 │       │   ├── java/com/senhafacil/app/
 │       │   │   ├── MainActivity.kt
-│       │   │   ├── data/preferences/
-│       │   │   │   └── SharedPreferencesThemeRepository.kt
+│       │   │   ├── data/preferences/SharedPreferencesThemeRepository.kt
 │       │   │   ├── domain/
 │       │   │   │   ├── generator/PasswordGenerator.kt
-│       │   │   │   ├── model/PasswordConfig.kt
-│       │   │   │   ├── model/PasswordOption.kt
-│       │   │   │   ├── model/ThemeMode.kt
+│       │   │   │   ├── model/ (PasswordConfig, PasswordOption, ThemeMode)
 │       │   │   │   └── repository/ThemePreferenceRepository.kt
 │       │   │   └── ui/
-│       │   │       ├── components/
-│       │   │       │   ├── GenerateButton.kt
-│       │   │       │   ├── PasswordDisplayCard.kt
-│       │   │       │   ├── PasswordLengthSlider.kt
-│       │   │       │   ├── PasswordOptionSelector.kt
-│       │   │       │   └── SplashOverlay.kt
+│       │   │       ├── components/ (GenerateButton, PasswordDisplayCard, PasswordLengthSlider, PasswordOptionSelector, SplashOverlay)
 │       │   │       ├── screen/PasswordGeneratorScreen.kt
 │       │   │       ├── state/PasswordUiState.kt
-│       │   │       ├── theme/
-│       │   │       │   ├── Color.kt
-│       │   │       │   ├── Shape.kt
-│       │   │       │   ├── Theme.kt
-│       │   │       │   ├── ThemeTransitionContainer.kt
-│       │   │       │   └── Type.kt
-│       │   │       ├── util/
-│       │   │       │   ├── ClipboardHelper.kt
-│       │   │       │   └── MotionModifiers.kt
+│       │   │       ├── theme/ (Color, Shape, Theme, ThemeTransitionContainer, Type)
+│       │   │       ├── util/ (ClipboardHelper, MotionModifiers)
 │       │   │       └── viewmodel/PasswordViewModel.kt
 │       │   └── res/
 │       │       ├── drawable/           # Vetores e camadas adaptativas
@@ -175,13 +121,11 @@ gerador-senhas-android/
 └── settings.gradle.kts
 ```
 
-</details>
-
 ---
 
 ## Como executar
 
-### Com Docker *(recomendado — sem Android Studio)*
+### Com Docker (recomendado — sem Android Studio)
 
 Pré-requisitos: **Docker** e **Docker Compose**.
 
@@ -199,7 +143,7 @@ docker compose run --rm build
 docker compose run --rm lint
 ```
 
-### Localmente *(sem Docker)*
+### Localmente (sem Docker)
 
 Com **JDK 17** e **Android SDK** (`platforms;android-36`, `build-tools;36.0.0`, `platform-tools`) configurados em `ANDROID_HOME`:
 
@@ -209,7 +153,7 @@ Com **JDK 17** e **Android SDK** (`platforms;android-36`, `build-tools;36.0.0`, 
 ./gradlew lintDebug
 ```
 
-**Saída do APK de debug:**
+Saída do APK de debug:
 
 ```text
 app/build/outputs/apk/debug/app-debug.apk
@@ -244,8 +188,4 @@ A suíte unitária (**18 testes JVM**) cobre:
 
 ---
 
-<div align="center">
-
 Desenvolvido por **[Samue1Fontes](https://github.com/Samue1Fontes)**
-
-</div>

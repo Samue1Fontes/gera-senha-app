@@ -9,7 +9,7 @@
     <string name="option_numbers_only">Números</string>
     <string name="option_alphanumeric">Letras e números</string>
     <string name="option_special_only">Especiais</string>
-    <string name="option_complete">Completa</string>
+    <string name="option_complete">Todos os caracteres</string>
     <string name="length_section_label">Tamanho</string>
     <string name="generate_password_button">Gerar senha</string>
     <string name="clip_label_password">Senha gerada</string>

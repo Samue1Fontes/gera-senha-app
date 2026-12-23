@@ -27,6 +27,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.senhafacil.app.R
 import com.senhafacil.app.domain.model.PasswordOption
+import com.senhafacil.app.ui.theme.GeraSenhaThemeTokens
 import com.senhafacil.app.ui.util.pressScale
 
 @Composable
@@ -91,19 +92,20 @@ private fun OptionButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val extendedColors = GeraSenhaThemeTokens.extendedColors
     val interactionSource = remember { MutableInteractionSource() }
     val containerColor = if (isSelected) {
-        MaterialTheme.colorScheme.primary
+        extendedColors.optionSelectedContainer
     } else {
         MaterialTheme.colorScheme.surface
     }
     val contentColor = if (isSelected) {
-        MaterialTheme.colorScheme.onPrimary
+        extendedColors.optionSelectedContent
     } else {
         MaterialTheme.colorScheme.onSurface
     }
     val borderColor = if (isSelected) {
-        MaterialTheme.colorScheme.primary
+        extendedColors.optionSelectedContainer
     } else {
         MaterialTheme.colorScheme.outline
     }

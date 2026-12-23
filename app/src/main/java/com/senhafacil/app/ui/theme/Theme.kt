@@ -13,6 +13,8 @@ import androidx.compose.ui.graphics.Color
 data class GeraSenhaExtendedColors(
     val ctaContainer: Color,
     val ctaContent: Color,
+    val optionSelectedContainer: Color,
+    val optionSelectedContent: Color,
     val success: Color,
     val isDark: Boolean
 )
@@ -21,6 +23,8 @@ private val LocalExtendedColors = staticCompositionLocalOf {
     GeraSenhaExtendedColors(
         ctaContainer = AzimovCtaContainer,
         ctaContent = AzimovCtaContent,
+        optionSelectedContainer = AzimovOptionSelectedContainer,
+        optionSelectedContent = AzimovOptionSelectedContent,
         success = AzimovSuccess,
         isDark = false
     )
@@ -59,6 +63,8 @@ private val ObsidianDarkColorScheme = darkColorScheme(
 private val AzimovExtendedColors = GeraSenhaExtendedColors(
     ctaContainer = AzimovCtaContainer,
     ctaContent = AzimovCtaContent,
+    optionSelectedContainer = AzimovOptionSelectedContainer,
+    optionSelectedContent = AzimovOptionSelectedContent,
     success = AzimovSuccess,
     isDark = false
 )
@@ -66,6 +72,8 @@ private val AzimovExtendedColors = GeraSenhaExtendedColors(
 private val ObsidianExtendedColors = GeraSenhaExtendedColors(
     ctaContainer = ObsidianCtaContainer,
     ctaContent = ObsidianCtaContent,
+    optionSelectedContainer = ObsidianOptionSelectedContainer,
+    optionSelectedContent = ObsidianOptionSelectedContent,
     success = ObsidianSuccess,
     isDark = true
 )

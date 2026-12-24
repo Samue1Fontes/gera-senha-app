@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SenhaFacil"
+rootProject.name = "GeraSenha"
 include(":app")

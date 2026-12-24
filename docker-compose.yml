@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: senhafacil-android-builder:latest
+    image: gera-senha-android-builder:latest
     working_dir: /workspace
     volumes:
       - .:/workspace
@@ -17,7 +17,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: senhafacil-android-builder:latest
+    image: gera-senha-android-builder:latest
     working_dir: /workspace
     volumes:
       - .:/workspace
@@ -31,7 +31,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: senhafacil-android-builder:latest
+    image: gera-senha-android-builder:latest
     working_dir: /workspace
     volumes:
       - .:/workspace
@@ -45,7 +45,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: senhafacil-android-builder:latest
+    image: gera-senha-android-builder:latest
     working_dir: /workspace
     volumes:
       - .:/workspace

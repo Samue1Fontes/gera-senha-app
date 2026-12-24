@@ -6,7 +6,7 @@
 
 **Gerador de senhas nativo Android — minimalista, seguro e 100% offline.**
 
-[![Versao](https://img.shields.io/badge/versao-1.0.0-141416?style=for-the-badge)](https://github.com/Samue1Fontes/gerador-senhas-android/releases)
+[![Versao](https://img.shields.io/badge/versao-1.0.0-141416?style=for-the-badge)](https://github.com/Samue1Fontes/gera-senha/releases)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2025.12.01-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/compose)
 [![Material 3](https://img.shields.io/badge/Material_3-Design-FE6A00?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
@@ -61,6 +61,12 @@ Logo oficial dividida **50/50** unindo as duas personalidades do aplicativo: met
 
 ---
 
+## Download
+
+Baixe o APK mais recente diretamente na página de [Releases](https://github.com/Samue1Fontes/gera-senha/releases/latest) (`gera-senha.apk`).
+
+---
+
 ## Arquitetura
 
 Padrão **MVVM + Unidirectional Data Flow (UDF)** com camada `domain` em **Kotlin puro** (sem dependências do Android SDK):
@@ -84,7 +90,7 @@ Padrão **MVVM + Unidirectional Data Flow (UDF)** com camada `domain` em **Kotli
 ## Estrutura de pastas
 
 ```text
-gerador-senhas-android/
+gera-senha/
 ├── app/
 │   ├── build.gradle.kts
 │   ├── proguard-rules.pro

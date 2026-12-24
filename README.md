@@ -30,6 +30,14 @@ Todas as senhas são geradas exclusivamente em memória usando `java.security.Se
 
 ---
 
+## Prévia
+
+| Abertura (Splash) | Claro (Azimov) | Escuro (Obsidian) |
+| :---: | :---: | :---: |
+| ![Splash](docs/screenshots/splash.png) | ![Tema Claro](docs/screenshots/light.png) | ![Tema Escuro](docs/screenshots/dark.png) |
+
+---
+
 ## Funcionalidades
 
 - **5 modos de geração:** **Letras** (`A–Z` / `a–z`), **Números** (`0–9`), **Letras e números**, **Especiais** e **Todos os caracteres**.
